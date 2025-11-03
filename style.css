@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Trirong", serif;
+    background-color: #ced6e0;
+}
+.container{
+    width: 600px;
+    height: 60%;
+    background-color: #FAFCFC;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: -7px 6px 46px 8px rgba(0,0,0,0.75);
+-webkit-box-shadow: -7px 6px 46px 8px rgba(0,0,0,0.75);
+-moz-box-shadow: -7px 6px 46px 8px rgba(0,0,0,0.75);
+}
+.left{
+   background-color: #FAFCFC;
+    width: 50%;
+    height: 75%;
+    border-radius: 10px;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+.icon{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px 0px 5px 0px;
+    
+}
+.icon1,.icon2,.icon3,.icon4{
+    text-align: center;
+    border: 2px solid rgb(107, 105, 105);
+    height: 30px;
+    width: 30px;
+    border-radius: 7px;
+}
+input[type="text"]{
+    height: 20px;
+    width: 150px;
+    outline: none;
+    border: 2px solid gray;
+    border-radius: 5px;
+    margin: 10px 0px 0px 20px;
+    text-align: center;
+    color: black;
+    background-color: #ced6e0;
+}
+.input-form {
+   padding-left: 30px;
+}
+
+.input-form button{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    margin: 10px 0px 0px 50px;
+    background-color: #5639AB;
+    color: #FAFCFC;
+    border: none;
+}
+.input-form button:hover{
+    background-color: #FAFCFC;
+    color: #5639AB;
+    border: 2px solid black;
+    font-weight: bold;
+}
+
+.right{
+    background-color:#5639AB;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    width: 50%;
+    height: 75%;
+    border-radius: 30% 0% 0% 30%;
+    color: #FAFCFC;
+}
+.right h1,p{
+    display: flex;
+    justify-content: center;
+}
+.right p{
+    text-align: center;
+}
+.right button{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    margin: 10px 0px 0px 50px;
+    background-color: #FAFCFC;
+    color: #5639AB;
+    border: none;
+}
+.right button:hover{
+    background-color: #FAFCFC;
+    color: #5639AB;
+    border: 2px solid black;
+    font-weight: bold;
+}
+.option p{
+    display: flex;
+    justify-content: center;
+}
+@media only screen and (max-width: 600px) {
+    .container{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    .right{
+        margin-top: 20px;
+        border-radius: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 10px;
+    }
+
+}
+
